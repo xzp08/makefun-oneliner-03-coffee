@@ -1,2 +1,7 @@
-# makefun-oneliner-03-coffee
-Coffee Machine Monday
+# Coffee Machine Monday
+
+[![make.fun](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
+
+I'm not slow — I'm respecting the gravity of Monday, one reluctant drip at a time.
+
+Run `python3 main.py` to write the line to `/output/entry.txt`.
