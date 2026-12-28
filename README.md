@@ -1,6 +1,6 @@
-# Coffee Machine Monday
-
 [![make.fun](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268?utm_source=github&utm_medium=readme_badge&utm_campaign=makefun_bounty&utm_content=u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268) [![rank](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/rank.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268?utm_source=github&utm_medium=readme_badge&utm_campaign=makefun_bounty&utm_content=u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268) [![reward](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/reward.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268?utm_source=github&utm_medium=readme_badge&utm_campaign=makefun_bounty&utm_content=u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
+
+# Coffee Machine Monday
 
 I'm not slow — I'm respecting the gravity of Monday, one reluctant drip at a time.
 
